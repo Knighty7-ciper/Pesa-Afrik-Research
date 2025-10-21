@@ -1,0 +1,94 @@
+{
+  "last_updated": "2025-10-22T00:00:00Z",
+  "methodology": "Purchasing Power Parity based on common goods basket",
+  "base_country": "Kenya",
+  "basket_items": 15,
+  "countries": [
+    {
+      "country": "Kenya",
+      "currency": "KES",
+      "official_usd_rate": 129.5,
+      "basket_total_local": 16925.0,
+      "basket_total_usd": 130.66,
+      "ppp_rate_vs_kenya": 1.0,
+      "act_ppp_value_local": 16925.0,
+      "purchasing_power_index": 100.0
+    },
+    {
+      "country": "Nigeria",
+      "currency": "NGN",
+      "official_usd_rate": 1650.0,
+      "basket_total_local": 168500.0,
+      "basket_total_usd": 102.12,
+      "ppp_rate_vs_kenya": 9.9558,
+      "act_ppp_value_local": 168500.0,
+      "purchasing_power_index": 100.44
+    },
+    {
+      "country": "South Africa",
+      "currency": "ZAR",
+      "official_usd_rate": 18.75,
+      "basket_total_local": 6486.2,
+      "basket_total_usd": 345.93,
+      "ppp_rate_vs_kenya": 0.3833,
+      "act_ppp_value_local": 6486.2,
+      "purchasing_power_index": 260.95
+    },
+    {
+      "country": "Ghana",
+      "currency": "GHS",
+      "official_usd_rate": 15.2,
+      "basket_total_local": 1777.0,
+      "basket_total_usd": 116.91,
+      "ppp_rate_vs_kenya": 0.105,
+      "act_ppp_value_local": 1777.0,
+      "purchasing_power_index": 952.34
+    },
+    {
+      "country": "Tanzania",
+      "currency": "TZS",
+      "official_usd_rate": 2650.0,
+      "basket_total_local": 442180.0,
+      "basket_total_usd": 166.86,
+      "ppp_rate_vs_kenya": 26.132,
+      "act_ppp_value_local": 442180.0,
+      "purchasing_power_index": 38.27
+    },
+    {
+      "country": "Uganda",
+      "currency": "UGX",
+      "official_usd_rate": 3750.0,
+      "basket_total_local": 667300.0,
+      "basket_total_usd": 177.95,
+      "ppp_rate_vs_kenya": 39.436,
+      "act_ppp_value_local": 667300.0,
+      "purchasing_power_index": 25.36
+    },
+    {
+      "country": "Egypt",
+      "currency": "EGP",
+      "official_usd_rate": 49.0,
+      "basket_total_local": 5617.5,
+      "basket_total_usd": 114.64,
+      "ppp_rate_vs_kenya": 0.332,
+      "act_ppp_value_local": 5617.5,
+      "purchasing_power_index": 301.27
+    },
+    {
+      "country": "Cameroon",
+      "currency": "XAF",
+      "official_usd_rate": 605.0,
+      "basket_total_local": 93850.0,
+      "basket_total_usd": 155.12,
+      "ppp_rate_vs_kenya": 5.5459,
+      "act_ppp_value_local": 93850.0,
+      "purchasing_power_index": 180.32
+    }
+  ],
+  "act_ppp_methodology": {
+    "concept": "ACT value determined by purchasing power across Africa, not USD peg",
+    "calculation": "1 ACT = cost of standard basket of goods in each country",
+    "independence": "Value reflects African economic reality, not foreign currency fluctuations",
+    "stability_mechanism": "Quarterly rebalancing based on basket price surveys across 8 countries"
+  }
+}

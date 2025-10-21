@@ -1,0 +1,121 @@
+country,currency,product,price_local,price_usd
+Kenya,KES,1kg Rice,150.00,1.16
+Kenya,KES,1L Cooking Oil,280.00,2.16
+Kenya,KES,1kg Maize Flour,120.00,0.93
+Kenya,KES,1L Milk,110.00,0.85
+Kenya,KES,1 Dozen Eggs,300.00,2.32
+Kenya,KES,1kg Sugar,140.00,1.08
+Kenya,KES,1kg Tomatoes,80.00,0.62
+Kenya,KES,1kg Onions,90.00,0.69
+Kenya,KES,1 Loaf Bread,55.00,0.42
+Kenya,KES,1kg Chicken,450.00,3.47
+Kenya,KES,Mobile Data 1GB,100.00,0.77
+Kenya,KES,Electricity 1kWh,24.00,0.19
+Kenya,KES,Public Transport 10km,50.00,0.39
+Kenya,KES,Restaurant Meal,400.00,3.09
+Kenya,KES,Rent 1BR Apartment,15000.00,115.83
+Nigeria,NGN,1kg Rice,1200.00,0.73
+Nigeria,NGN,1L Cooking Oil,2500.00,1.52
+Nigeria,NGN,1kg Maize Flour,800.00,0.48
+Nigeria,NGN,1L Milk,1400.00,0.85
+Nigeria,NGN,1 Dozen Eggs,2200.00,1.33
+Nigeria,NGN,1kg Sugar,1100.00,0.67
+Nigeria,NGN,1kg Tomatoes,600.00,0.36
+Nigeria,NGN,1kg Onions,700.00,0.42
+Nigeria,NGN,1 Loaf Bread,500.00,0.30
+Nigeria,NGN,1kg Chicken,3500.00,2.12
+Nigeria,NGN,Mobile Data 1GB,1000.00,0.61
+Nigeria,NGN,Electricity 1kWh,180.00,0.11
+Nigeria,NGN,Public Transport 10km,400.00,0.24
+Nigeria,NGN,Restaurant Meal,3000.00,1.82
+Nigeria,NGN,Rent 1BR Apartment,150000.00,90.91
+South Africa,ZAR,1kg Rice,25.00,1.33
+South Africa,ZAR,1L Cooking Oil,45.00,2.40
+South Africa,ZAR,1kg Maize Flour,18.00,0.96
+South Africa,ZAR,1L Milk,20.00,1.07
+South Africa,ZAR,1 Dozen Eggs,38.00,2.03
+South Africa,ZAR,1kg Sugar,22.00,1.17
+South Africa,ZAR,1kg Tomatoes,15.00,0.80
+South Africa,ZAR,1kg Onions,16.00,0.85
+South Africa,ZAR,1 Loaf Bread,14.00,0.75
+South Africa,ZAR,1kg Chicken,65.00,3.47
+South Africa,ZAR,Mobile Data 1GB,50.00,2.67
+South Africa,ZAR,Electricity 1kWh,3.20,0.17
+South Africa,ZAR,Public Transport 10km,25.00,1.33
+South Africa,ZAR,Restaurant Meal,120.00,6.40
+South Africa,ZAR,Rent 1BR Apartment,6000.00,320.00
+Ghana,GHS,1kg Rice,18.00,1.18
+Ghana,GHS,1L Cooking Oil,35.00,2.30
+Ghana,GHS,1kg Maize Flour,12.00,0.79
+Ghana,GHS,1L Milk,16.00,1.05
+Ghana,GHS,1 Dozen Eggs,28.00,1.84
+Ghana,GHS,1kg Sugar,15.00,0.99
+Ghana,GHS,1kg Tomatoes,8.00,0.53
+Ghana,GHS,1kg Onions,10.00,0.66
+Ghana,GHS,1 Loaf Bread,7.00,0.46
+Ghana,GHS,1kg Chicken,45.00,2.96
+Ghana,GHS,Mobile Data 1GB,15.00,0.99
+Ghana,GHS,Electricity 1kWh,2.80,0.18
+Ghana,GHS,Public Transport 10km,8.00,0.53
+Ghana,GHS,Restaurant Meal,50.00,3.29
+Ghana,GHS,Rent 1BR Apartment,1500.00,98.68
+Tanzania,TZS,1kg Rice,3500.00,1.32
+Tanzania,TZS,1L Cooking Oil,6000.00,2.26
+Tanzania,TZS,1kg Maize Flour,2200.00,0.83
+Tanzania,TZS,1L Milk,2800.00,1.06
+Tanzania,TZS,1 Dozen Eggs,5500.00,2.08
+Tanzania,TZS,1kg Sugar,3200.00,1.21
+Tanzania,TZS,1kg Tomatoes,1500.00,0.57
+Tanzania,TZS,1kg Onions,1800.00,0.68
+Tanzania,TZS,1 Loaf Bread,1200.00,0.45
+Tanzania,TZS,1kg Chicken,9000.00,3.40
+Tanzania,TZS,Mobile Data 1GB,2000.00,0.75
+Tanzania,TZS,Electricity 1kWh,480.00,0.18
+Tanzania,TZS,Public Transport 10km,1000.00,0.38
+Tanzania,TZS,Restaurant Meal,8000.00,3.02
+Tanzania,TZS,Rent 1BR Apartment,400000.00,150.94
+Uganda,UGX,1kg Rice,5000.00,1.33
+Uganda,UGX,1L Cooking Oil,9000.00,2.40
+Uganda,UGX,1kg Maize Flour,3000.00,0.80
+Uganda,UGX,1L Milk,4000.00,1.07
+Uganda,UGX,1 Dozen Eggs,8000.00,2.13
+Uganda,UGX,1kg Sugar,4500.00,1.20
+Uganda,UGX,1kg Tomatoes,2000.00,0.53
+Uganda,UGX,1kg Onions,2500.00,0.67
+Uganda,UGX,1 Loaf Bread,1800.00,0.48
+Uganda,UGX,1kg Chicken,12000.00,3.20
+Uganda,UGX,Mobile Data 1GB,3000.00,0.80
+Uganda,UGX,Electricity 1kWh,650.00,0.17
+Uganda,UGX,Public Transport 10km,1500.00,0.40
+Uganda,UGX,Restaurant Meal,12000.00,3.20
+Uganda,UGX,Rent 1BR Apartment,600000.00,160.00
+Egypt,EGP,1kg Rice,35.00,0.71
+Egypt,EGP,1L Cooking Oil,80.00,1.63
+Egypt,EGP,1kg Maize Flour,25.00,0.51
+Egypt,EGP,1L Milk,30.00,0.61
+Egypt,EGP,1 Dozen Eggs,60.00,1.22
+Egypt,EGP,1kg Sugar,32.00,0.65
+Egypt,EGP,1kg Tomatoes,15.00,0.31
+Egypt,EGP,1kg Onions,18.00,0.37
+Egypt,EGP,1 Loaf Bread,12.00,0.24
+Egypt,EGP,1kg Chicken,110.00,2.24
+Egypt,EGP,Mobile Data 1GB,40.00,0.82
+Egypt,EGP,Electricity 1kWh,5.50,0.11
+Egypt,EGP,Public Transport 10km,20.00,0.41
+Egypt,EGP,Restaurant Meal,150.00,3.06
+Egypt,EGP,Rent 1BR Apartment,5000.00,102.04
+Cameroon,XAF,1kg Rice,900.00,1.49
+Cameroon,XAF,1L Cooking Oil,1800.00,2.98
+Cameroon,XAF,1kg Maize Flour,600.00,0.99
+Cameroon,XAF,1L Milk,800.00,1.32
+Cameroon,XAF,1 Dozen Eggs,1500.00,2.48
+Cameroon,XAF,1kg Sugar,850.00,1.40
+Cameroon,XAF,1kg Tomatoes,400.00,0.66
+Cameroon,XAF,1kg Onions,500.00,0.83
+Cameroon,XAF,1 Loaf Bread,300.00,0.50
+Cameroon,XAF,1kg Chicken,2500.00,4.13
+Cameroon,XAF,Mobile Data 1GB,500.00,0.83
+Cameroon,XAF,Electricity 1kWh,110.00,0.18
+Cameroon,XAF,Public Transport 10km,300.00,0.50
+Cameroon,XAF,Restaurant Meal,3000.00,4.96
+Cameroon,XAF,Rent 1BR Apartment,80000.00,132.23

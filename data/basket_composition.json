@@ -1,0 +1,30 @@
+{
+  "last_updated": "2025-10-22T00:00:00Z",
+  "basket_value_usd": 1.0,
+  "components": [
+    {
+      "asset": "Gold (XAU)",
+      "weight": 0.4,
+      "value_usd": 0.4,
+      "troy_ounces_per_act": 0.0001485,
+      "current_gold_price_usd": 2693.5
+    },
+    {
+      "asset": "US Dollar (USD)",
+      "weight": 0.3,
+      "value_usd": 0.3,
+      "holdings_per_act": 0.3,
+      "exchange_rate": 1.0
+    },
+    {
+      "asset": "Euro (EUR)",
+      "weight": 0.3,
+      "value_usd": 0.3,
+      "holdings_per_act": 0.275,
+      "exchange_rate": 1.09
+    }
+  ],
+  "rebalancing_frequency": "quarterly",
+  "last_rebalance_date": "2025-10-01",
+  "next_rebalance_date": "2026-01-01"
+}

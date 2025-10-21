@@ -1,0 +1,62 @@
+[
+  {
+    "year": 2025,
+    "total_users": 50000,
+    "active_monthly_users": 35000,
+    "total_transactions": 500000,
+    "transaction_volume_usd": 10000000,
+    "act_tokens_in_circulation": 5000000,
+    "average_transaction_value_usd": 20.0,
+    "revenue_usd": 50000,
+    "operating_costs_usd": 30000,
+    "net_profit_usd": 20000
+  },
+  {
+    "year": 2026,
+    "total_users": 90000,
+    "active_monthly_users": 59500,
+    "total_transactions": 950000,
+    "transaction_volume_usd": 18500000,
+    "act_tokens_in_circulation": 8000000,
+    "average_transaction_value_usd": 20.4,
+    "revenue_usd": 100000,
+    "operating_costs_usd": 45000,
+    "net_profit_usd": 50000
+  },
+  {
+    "year": 2027,
+    "total_users": 162000,
+    "active_monthly_users": 101149,
+    "total_transactions": 1805000,
+    "transaction_volume_usd": 34225000,
+    "act_tokens_in_circulation": 12800000,
+    "average_transaction_value_usd": 20.81,
+    "revenue_usd": 200000,
+    "operating_costs_usd": 67500,
+    "net_profit_usd": 125000
+  },
+  {
+    "year": 2028,
+    "total_users": 291600,
+    "active_monthly_users": 171954,
+    "total_transactions": 3429499,
+    "transaction_volume_usd": 63316250,
+    "act_tokens_in_circulation": 20480000,
+    "average_transaction_value_usd": 21.22,
+    "revenue_usd": 400000,
+    "operating_costs_usd": 101250,
+    "net_profit_usd": 312500
+  },
+  {
+    "year": 2029,
+    "total_users": 524880,
+    "active_monthly_users": 292323,
+    "total_transactions": 6516049,
+    "transaction_volume_usd": 117135062,
+    "act_tokens_in_circulation": 32768000,
+    "average_transaction_value_usd": 21.65,
+    "revenue_usd": 800000,
+    "operating_costs_usd": 151875,
+    "net_profit_usd": 781250
+  }
+]

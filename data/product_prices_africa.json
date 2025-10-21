@@ -1,0 +1,170 @@
+{
+  "Kenya": {
+    "currency": "KES",
+    "usd_exchange_rate": 129.5,
+    "basket": {
+      "1kg Rice": 150.0,
+      "1L Cooking Oil": 280.0,
+      "1kg Maize Flour": 120.0,
+      "1L Milk": 110.0,
+      "1 Dozen Eggs": 300.0,
+      "1kg Sugar": 140.0,
+      "1kg Tomatoes": 80.0,
+      "1kg Onions": 90.0,
+      "1 Loaf Bread": 55.0,
+      "1kg Chicken": 450.0,
+      "Mobile Data 1GB": 100.0,
+      "Electricity 1kWh": 24.0,
+      "Public Transport 10km": 50.0,
+      "Restaurant Meal": 400.0,
+      "Rent 1BR Apartment": 15000.0
+    }
+  },
+  "Nigeria": {
+    "currency": "NGN",
+    "usd_exchange_rate": 1650.0,
+    "basket": {
+      "1kg Rice": 1200.0,
+      "1L Cooking Oil": 2500.0,
+      "1kg Maize Flour": 800.0,
+      "1L Milk": 1400.0,
+      "1 Dozen Eggs": 2200.0,
+      "1kg Sugar": 1100.0,
+      "1kg Tomatoes": 600.0,
+      "1kg Onions": 700.0,
+      "1 Loaf Bread": 500.0,
+      "1kg Chicken": 3500.0,
+      "Mobile Data 1GB": 1000.0,
+      "Electricity 1kWh": 180.0,
+      "Public Transport 10km": 400.0,
+      "Restaurant Meal": 3000.0,
+      "Rent 1BR Apartment": 150000.0
+    }
+  },
+  "South Africa": {
+    "currency": "ZAR",
+    "usd_exchange_rate": 18.75,
+    "basket": {
+      "1kg Rice": 25.0,
+      "1L Cooking Oil": 45.0,
+      "1kg Maize Flour": 18.0,
+      "1L Milk": 20.0,
+      "1 Dozen Eggs": 38.0,
+      "1kg Sugar": 22.0,
+      "1kg Tomatoes": 15.0,
+      "1kg Onions": 16.0,
+      "1 Loaf Bread": 14.0,
+      "1kg Chicken": 65.0,
+      "Mobile Data 1GB": 50.0,
+      "Electricity 1kWh": 3.2,
+      "Public Transport 10km": 25.0,
+      "Restaurant Meal": 120.0,
+      "Rent 1BR Apartment": 6000.0
+    }
+  },
+  "Ghana": {
+    "currency": "GHS",
+    "usd_exchange_rate": 15.2,
+    "basket": {
+      "1kg Rice": 18.0,
+      "1L Cooking Oil": 35.0,
+      "1kg Maize Flour": 12.0,
+      "1L Milk": 16.0,
+      "1 Dozen Eggs": 28.0,
+      "1kg Sugar": 15.0,
+      "1kg Tomatoes": 8.0,
+      "1kg Onions": 10.0,
+      "1 Loaf Bread": 7.0,
+      "1kg Chicken": 45.0,
+      "Mobile Data 1GB": 15.0,
+      "Electricity 1kWh": 2.8,
+      "Public Transport 10km": 8.0,
+      "Restaurant Meal": 50.0,
+      "Rent 1BR Apartment": 1500.0
+    }
+  },
+  "Tanzania": {
+    "currency": "TZS",
+    "usd_exchange_rate": 2650.0,
+    "basket": {
+      "1kg Rice": 3500.0,
+      "1L Cooking Oil": 6000.0,
+      "1kg Maize Flour": 2200.0,
+      "1L Milk": 2800.0,
+      "1 Dozen Eggs": 5500.0,
+      "1kg Sugar": 3200.0,
+      "1kg Tomatoes": 1500.0,
+      "1kg Onions": 1800.0,
+      "1 Loaf Bread": 1200.0,
+      "1kg Chicken": 9000.0,
+      "Mobile Data 1GB": 2000.0,
+      "Electricity 1kWh": 480.0,
+      "Public Transport 10km": 1000.0,
+      "Restaurant Meal": 8000.0,
+      "Rent 1BR Apartment": 400000.0
+    }
+  },
+  "Uganda": {
+    "currency": "UGX",
+    "usd_exchange_rate": 3750.0,
+    "basket": {
+      "1kg Rice": 5000.0,
+      "1L Cooking Oil": 9000.0,
+      "1kg Maize Flour": 3000.0,
+      "1L Milk": 4000.0,
+      "1 Dozen Eggs": 8000.0,
+      "1kg Sugar": 4500.0,
+      "1kg Tomatoes": 2000.0,
+      "1kg Onions": 2500.0,
+      "1 Loaf Bread": 1800.0,
+      "1kg Chicken": 12000.0,
+      "Mobile Data 1GB": 3000.0,
+      "Electricity 1kWh": 650.0,
+      "Public Transport 10km": 1500.0,
+      "Restaurant Meal": 12000.0,
+      "Rent 1BR Apartment": 600000.0
+    }
+  },
+  "Egypt": {
+    "currency": "EGP",
+    "usd_exchange_rate": 49.0,
+    "basket": {
+      "1kg Rice": 35.0,
+      "1L Cooking Oil": 80.0,
+      "1kg Maize Flour": 25.0,
+      "1L Milk": 30.0,
+      "1 Dozen Eggs": 60.0,
+      "1kg Sugar": 32.0,
+      "1kg Tomatoes": 15.0,
+      "1kg Onions": 18.0,
+      "1 Loaf Bread": 12.0,
+      "1kg Chicken": 110.0,
+      "Mobile Data 1GB": 40.0,
+      "Electricity 1kWh": 5.5,
+      "Public Transport 10km": 20.0,
+      "Restaurant Meal": 150.0,
+      "Rent 1BR Apartment": 5000.0
+    }
+  },
+  "Cameroon": {
+    "currency": "XAF",
+    "usd_exchange_rate": 605.0,
+    "basket": {
+      "1kg Rice": 900.0,
+      "1L Cooking Oil": 1800.0,
+      "1kg Maize Flour": 600.0,
+      "1L Milk": 800.0,
+      "1 Dozen Eggs": 1500.0,
+      "1kg Sugar": 850.0,
+      "1kg Tomatoes": 400.0,
+      "1kg Onions": 500.0,
+      "1 Loaf Bread": 300.0,
+      "1kg Chicken": 2500.0,
+      "Mobile Data 1GB": 500.0,
+      "Electricity 1kWh": 110.0,
+      "Public Transport 10km": 300.0,
+      "Restaurant Meal": 3000.0,
+      "Rent 1BR Apartment": 80000.0
+    }
+  }
+}
